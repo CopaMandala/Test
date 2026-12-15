@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CopaMandala · 个人主页</title>
+  <meta name="description" content="CopaMandala 的个人主页，记录我的项目、想法与成长。">
+  <meta name="theme-color" content="#f5f6fb">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = stored || (prefersDark ? 'dark' : 'light');
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="CopaMandala 首页">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span class="brand-name">CopaMandala</span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到深色模式" title="切换主题">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>欢迎来到我的个人主页</p>
+          <h1>你好，我是 <span class="gradient-text">CopaMandala</span></h1>
+          <p class="lead">一名热爱编程与创造的开发者。这里记录我的项目、想法与成长。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              查看我的项目
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/CopaMandala" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-1.9c-3.12.68-3.78-1.5-3.78-1.5-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.55 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.97 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.69.11 2.97.72.79 1.16 1.79 1.16 3.02 0 4.31-2.63 5.27-5.13 5.55.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z" fill="currentColor"/></svg>
+              GitHub
+            </a>
+          </div>
+          <ul class="hero-facts" aria-label="简介标签">
+            <li>热爱编程</li>
+            <li>喜欢创造</li>
+            <li>持续学习</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="false">
+          <div class="avatar-wrap">
+            <span class="avatar-ring" aria-hidden="true"></span>
+            <img class="avatar" src="assets/avatar.jpg" alt="CopaMandala 的头像" width="460" height="460">
+          </div>
+          <span class="float-chip chip-1" aria-hidden="true">💻 写代码</span>
+          <span class="float-chip chip-2" aria-hidden="true">🚀 做项目</span>
+          <span class="float-chip chip-3" aria-hidden="true">🌱 持续学习</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">About</p>
+          <h2>关于我</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <p>你好！欢迎来到我的个人主页。我平时喜欢写代码、做小项目，也喜欢把有趣的想法一步步变成现实。</p>
+            <p>这个网站是我的线上小天地，用来展示我的作品和近况。它会随着我的成长不断更新，希望你会喜欢。</p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="card highlight reveal">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8.5 8 4 12l4.5 4M15.5 8 20 12l-4.5 4M13.5 5l-3 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <h3>写代码</h3>
+                <p>喜欢用代码解决实际问题，也享受折腾新东西的过程。</p>
+              </div>
+            </div>
+            <div class="card highlight reveal">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 15.5c-1.9 0-3.5-1.4-3.5-3.2 0-2.2 2.3-3.3 3.5-6.3 1.2 3 3.5 4.1 3.5 6.3 0 1.8-1.6 3.2-3.5 3.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.5 18.5c1.6 1.3 3.5 2 5.5 2s3.9-.7 5.5-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <div>
+                <h3>做项目</h3>
+                <p>把脑海里的点子做成看得见、用得上的小作品。</p>
+              </div>
+            </div>
+            <div class="card highlight reveal">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21V5.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20M8 7.5h8M8 11h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <div>
+                <h3>持续学习</h3>
+                <p>保持好奇心，把每一次尝试都当作新的积累。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Projects</p>
+          <h2>我的项目</h2>
+          <p class="section-sub">一些我做过或正在做的小项目。</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">🐍</span>
+              <span class="tag">小游戏</span>
+            </div>
+            <h3>贪吃蛇小游戏</h3>
+            <p>一个经典又上头的贪吃蛇小游戏，在浏览器里就能直接玩。</p>
+            <a class="project-link" href="https://github.com/CopaMandala/snake-game" target="_blank" rel="noopener noreferrer">
+              查看源码
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">🧪</span>
+              <span class="tag">测试项目</span>
+            </div>
+            <h3>Test</h3>
+            <p>这是个测试项目，用来尝试验证想法和记录一些练习。</p>
+            <a class="project-link" href="https://github.com/CopaMandala/Test" target="_blank" rel="noopener noreferrer">
+              查看源码
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="card project-card project-coming reveal">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">✨</span>
+              <span class="tag">计划中</span>
+            </div>
+            <h3>更多项目正在路上</h3>
+            <p>新的想法正在酝酿，敬请期待。</p>
+            <a class="project-link" href="https://github.com/CopaMandala?tab=repositories" target="_blank" rel="noopener noreferrer">
+              浏览所有仓库
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="card contact-card reveal">
+          <div>
+            <p class="section-eyebrow">Contact</p>
+            <h2>想和我聊聊？</h2>
+            <p>欢迎在 GitHub 上找到我，看看我的项目，或者打个招呼。</p>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/CopaMandala" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-1.9c-3.12.68-3.78-1.5-3.78-1.5-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.55 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.97 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.69.11 2.97.72.79 1.16 1.79 1.16 3.02 0 4.31-2.63 5.27-5.13 5.55.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z" fill="currentColor"/></svg>
+            访问 GitHub 主页
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> CopaMandala · 用热爱与代码搭建</p>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
