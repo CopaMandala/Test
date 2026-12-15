@@ -19,6 +19,7 @@
   --orb-2: rgba(6, 182, 212, 0.18);
   --orb-3: rgba(244, 114, 182, 0.14);
   --gradient: linear-gradient(100deg, #4f46e5 0%, #0ea5e9 58%, #06b6d4 100%);
+  --btn-gradient: linear-gradient(100deg, #4338ca 0%, #0e7490 100%);
   --font-sans: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
     "Noto Sans SC", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -43,6 +44,7 @@
   --orb-2: rgba(6, 182, 212, 0.16);
   --orb-3: rgba(244, 114, 182, 0.12);
   --gradient: linear-gradient(100deg, #a5b4fc 0%, #38bdf8 58%, #22d3ee 100%);
+  --btn-gradient: linear-gradient(100deg, #a5b4fc 0%, #38bdf8 100%);
 }
 
 /* ===== Base ===== */
@@ -194,8 +196,8 @@ ul {
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  background: var(--gradient);
-  color: #fff;
+  background: var(--btn-gradient);
+  color: var(--accent-contrast);
   font-size: 1.05rem;
   font-weight: 800;
   box-shadow: 0 8px 18px -8px rgba(79, 70, 229, 0.7);
@@ -297,8 +299,8 @@ ul {
 }
 
 .btn-primary {
-  background: var(--gradient);
-  color: #fff;
+  background: var(--btn-gradient);
+  color: var(--accent-contrast);
   box-shadow: 0 14px 30px -14px rgba(79, 70, 229, 0.75);
 }
 
